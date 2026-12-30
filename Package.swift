@@ -1,0 +1,33 @@
+// swift-tools-version: 5.9
+import PackageDescription
+
+let package = Package(
+    name: "CapgoCapacitorNative3D",
+    platforms: [.iOS(.v16)],
+    products: [
+        .library(
+            name: "CapgoCapacitorNative3D",
+            targets: ["Native3DPlugin"])
+    ],
+    dependencies: [
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
+        .package(url: "https://github.com/Cap-go/capacitor-native-surface.git", from: "9.0.0")
+    ],
+    targets: [
+        .target(
+            name: "Native3DPlugin",
+            dependencies: [
+                .product(name: "Capacitor", package: "capacitor"),
+                .product(name: "CapgoNativeSurfaceCore", package: "capacitor-native-surface")
+            ],
+            path: "ios/Sources/Native3DPlugin",
+            linkerSettings: [
+                .linkedFramework("SceneKit"),
+                .linkedFramework("Metal")
+            ]),
+        .testTarget(
+            name: "Native3DPluginTests",
+            dependencies: ["Native3DPlugin"],
+            path: "ios/Tests/Native3DPluginTests")
+    ]
+)
