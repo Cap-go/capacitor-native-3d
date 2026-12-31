@@ -4,7 +4,7 @@
 <p align="center"><b>Native 3D models in your web UI. SceneKit and Metal on iOS, hardware rendering on Android, drawn into a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-3d/main/assets/hero.png" alt="Native 3D torus with a transparent background over HTML" width="720" /></p>
-<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
 
 Showing a product or object in 3D usually means a heavy WebGL engine or a native view that breaks your layout. **Native 3D renders the model in native code** and streams it into a canvas, so it scrolls, layers, and rounds its corners like any other element, while the user orbits and zooms it with their fingers.
 
