@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-native-3d",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Capacitor 9 plugin for native 3D PBR model rendering inside a DOM canvas with transparent backgrounds, orbit drag, and pinch-to-zoom.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
