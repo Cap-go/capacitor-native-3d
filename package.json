@@ -13,7 +13,7 @@
     "ios/Sources",
     "ios/Tests",
     "Package.swift",
-    "CapgoCapacitorNative3D.podspec",
+    "CapgoCapacitorNative3d.podspec",
     "android/proguard-rules.pro"
   ],
   "author": "Martin Donadieu <martin@capgo.app>",
@@ -40,7 +40,7 @@
   ],
   "scripts": {
     "verify": "bun run verify:ios && bun run verify:android && bun run verify:web",
-    "verify:ios": "xcodebuild -scheme CapgoCapacitorNative3D -destination generic/platform=iOS",
+    "verify:ios": "xcodebuild -scheme CapgoCapacitorNative3d -destination generic/platform=iOS",
     "verify:android": "cd android && ./gradlew clean build test && cd ..",
     "verify:web": "bun run build",
     "lint": "bun run check:ios-dynamic-dispatch && bun run eslint && bun run prettier -- --check && bun run swiftlint -- lint",

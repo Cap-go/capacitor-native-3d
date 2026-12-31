@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "CapgoCapacitorNative3D",
+    name: "CapgoCapacitorNative3d",
     platforms: [.iOS(.v16)],
     products: [
         .library(
-            name: "CapgoCapacitorNative3D",
+            name: "CapgoCapacitorNative3d",
             targets: ["Native3DPlugin"])
     ],
     dependencies: [
