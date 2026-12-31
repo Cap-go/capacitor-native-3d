@@ -3,7 +3,7 @@ require 'json'
 package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
 
 Pod::Spec.new do |s|
-  s.name = 'CapgoCapacitorNative3D'
+  s.name = 'CapgoCapacitorNative3d'
   s.version = package['version']
   s.summary = package['description']
   s.license = package['license']

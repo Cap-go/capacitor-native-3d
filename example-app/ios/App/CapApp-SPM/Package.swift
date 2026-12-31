@@ -12,14 +12,14 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
-        .package(name: "CapgoCapacitorNative3D", path: "../../../node_modules/.bun/@capgo+capacitor-native-3d@file+../node_modules/@capgo/capacitor-native-3d")
+        .package(name: "CapgoCapacitorNative3d", path: "../../../node_modules/.bun/@capgo+capacitor-native-3d@file+../node_modules/@capgo/capacitor-native-3d")
     ],
     targets: [
         .target(
             name: "CapApp-SPM",
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-ios"),
-                .product(name: "CapgoCapacitorNative3D", package: "CapgoCapacitorNative3D")
+                .product(name: "CapgoCapacitorNative3d", package: "CapgoCapacitorNative3d")
             ]
         )
     ]
