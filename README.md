@@ -21,8 +21,8 @@ Showing a product or object in 3D usually means a heavy WebGL engine or a native
 ## Try it in 30 seconds
 
 ```bash
-npm install @capgo/capacitor-native-3d @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-3d
+bunx cap sync
 ```
 
 ```ts
@@ -109,12 +109,14 @@ Then use the following prompt:
 Use the `capacitor-plugins` skill from `cap-go/capacitor-skills` to install the `@capgo/capacitor-native-3d` plugin in my project.
 ```
 
-If you prefer Manual Setup, install the plugin alongside `@capgo/capacitor-native-surface` and sync native projects:
+If you prefer Manual Setup, install the plugin and sync native projects:
 
 ```bash
-npm install @capgo/capacitor-native-3d @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-3d
+bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure, no Podfile edits.
 
 ## Usage
 
