@@ -1,5 +1,44 @@
 # @capgo/capacitor-native-3d
 
+<!-- native-surface-hero -->
+<p align="center"><b>Native 3D models in your web UI. SceneKit and Metal on iOS, hardware rendering on Android, drawn into a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-3d/main/assets/hero.png" alt="Native 3D torus with a transparent background over HTML" width="720" /></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
+
+Showing a product or object in 3D usually means a heavy WebGL engine or a native view that breaks your layout. **Native 3D renders the model in native code** and streams it into a canvas, so it scrolls, layers, and rounds its corners like any other element, while the user orbits and zooms it with their fingers.
+
+## Why it's special
+
+- **It is just a `<canvas>`.** Rounded corners, `z-index`, CSS transforms, scrolling, and HTML modals on top all work, because the native frames land in a normal DOM element. No native view floating over your WebView, no transparent-WebView hacks.
+- **Real transparency.** Frames carry an alpha channel, so content floats over your own HTML, gradients, and photos.
+- **Touch goes back to native.** Drag, tap, and pinch on the canvas are sent to the native renderer in real time.
+- **Runs in the browser too.** The same API has a WebGL / Canvas2D preview, so you can build and test the UI on desktop before opening Xcode or Android Studio.
+- **Load your own models.** `.usdz`, `.scn`, and `.obj` on iOS and `.obj` on Android, plus four built-in showcase models.
+- **Live materials.** Change metalness, roughness, and color while it renders.
+- **Orbit and zoom** with drag and pinch, or drive the camera from code.
+
+## Try it in 30 seconds
+
+```bash
+bun add @capgo/capacitor-native-3d
+bunx cap sync
+```
+
+```ts
+import { defineNative3DElement } from '@capgo/capacitor-native-3d';
+defineNative3DElement();
+```
+
+```html
+<native-3d-canvas model="metallic-torus" alpha></native-3d-canvas>
+```
+
+[Documentation](https://capgo.app/docs/plugins/native-3d/) · [All Native Surface libraries](https://capgo.app/libraries/) · [Demo app with every library](https://github.com/Cap-go/capacitor-native-surface/tree/main/example-app)
+
+<p align="center"><sub>Part of the <b>Native Surface</b> family: <a href="https://github.com/Cap-go/capacitor-native-surface">surface</a> · <a href="https://github.com/Cap-go/capacitor-native-shader">shader</a> · <a href="https://github.com/Cap-go/capacitor-native-3d">3d</a> · <a href="https://github.com/Cap-go/capacitor-native-charts">charts</a> · <a href="https://github.com/Cap-go/capacitor-native-popup">popup</a> · <a href="https://github.com/Cap-go/capacitor-native-lottie">lottie</a> · <a href="https://capgo.app/libraries/">all libraries</a></sub></p>
+<!-- /native-surface-hero -->
+
 <a href="https://capgo.app/?ref=plugin_native_3d"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-3d" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
@@ -70,12 +109,14 @@ Then use the following prompt:
 Use the `capacitor-plugins` skill from `cap-go/capacitor-skills` to install the `@capgo/capacitor-native-3d` plugin in my project.
 ```
 
-If you prefer Manual Setup, install the plugin alongside `@capgo/capacitor-native-surface` and sync native projects:
+If you prefer Manual Setup, install the plugin and sync native projects:
 
 ```bash
-npm install @capgo/capacitor-native-3d @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-3d
+bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure.
 
 ## Usage
 
