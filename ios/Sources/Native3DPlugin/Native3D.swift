@@ -14,7 +14,7 @@ public struct Native3DMaterialConfig: Sendable {
 }
 
 @objc public class Native3D: NSObject {
-    public static let pluginVersion = "9.0.0"
+    public static let pluginVersion = "9.0.2"
     public static let builtInModels: [String] = [
         "metallic-torus",
         "crystal-icosahedron",

@@ -2,7 +2,7 @@ package app.capgo.native3d
 
 class Native3D {
     companion object {
-        const val PLUGIN_VERSION = "9.0.0"
+        const val PLUGIN_VERSION = "9.0.2"
         val BUILT_IN_MODELS: List<String> = listOf(
             "metallic-torus",
             "crystal-icosahedron",
